@@ -1,0 +1,166 @@
+/* Base Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  /* Body Styling */
+  body {
+    font-family: Arial, sans-serif;
+    height: 100vh;
+    background: linear-gradient(to bottom, skyblue 30%, rgb(128, 207, 238) 70%, green 100%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    overflow: hidden;
+    position: relative;
+    padding: 20px;
+  }
+  
+  /* Header */
+  .header {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #2a1a55;
+    text-align: center;
+    z-index: 10;
+  }
+  
+  /* Button */
+  .open-modal {
+    padding: 12px 28px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #8b0000, #4b0000); /* Wine red to dark red */
+    color: #fff;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(128, 0, 128, 0.6); /* Purple shadow */
+    transition: all 0.3s ease;
+  }
+  
+  .open-modal:hover {
+    box-shadow: 0 6px 20px rgba(80, 2, 80, 0.8);
+  }
+  
+  /* Modal Overlay */
+  .modal-overlay {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.6);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 100;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+  }
+  
+  .modal-overlay.active {
+    display: flex;
+    opacity: 1;
+  }
+  
+  /* Modal Box */
+  .modal-box {
+    background: #fff;
+    border-radius: 12px;
+    padding: 50px 25px 25px 25px; /* Extra top padding for close button */
+    min-width: 320px;
+    max-width: 500px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    position: relative;
+    animation: fadeScaleIn 0.3s forwards ease;
+    transform: scale(0.8);
+    opacity: 0;
+    text-align: center;
+    overflow: visible;
+  }
+  
+  /* Modal Content (optional if you want to wrap content) */
+  .modal-content {
+    padding-top: 10px;
+    font-size: 1.1rem;
+    color: #333;
+  }
+  
+  /* Close Button */
+  .close-btn {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    font-size: 1.2rem;           /* smaller size */
+    width: 28px;                 /* square box */
+    height: 28px;
+    line-height: 28px;           /* vertically center the × */
+    text-align: center;
+    cursor: pointer;
+    color: #333;                 /* dark gray */
+    background: #f0f0f0;         /* light gray background */
+    border: 1px solid #999;      /* subtle border */
+    border-radius: 3px;          /* slight rounding */
+    user-select: none;
+    transition: background-color 0.2s ease, color 0.2s ease;
+    box-shadow: none;            /* no shadow for minimal look */
+    font-weight: bold;
+    z-index: 10;
+  }
+  
+  .close-btn:hover {
+    background-color: #e81123;   /* Windows red close hover */
+    color: white;
+    border-color: #e81123;
+  }
+  
+  
+  /* Responsive */
+  @media (max-width: 600px) {
+    .modal-box {
+      width: 90%;
+      padding: 40px 20px 20px 20px;
+    }
+  }
+  
+  /* Clouds */
+  .cloud {
+    position: absolute;
+    background: #fff;
+    border-radius: 50%;
+    z-index: 1;
+    opacity: 0.7;
+  }
+  
+  .cloud1 {
+    width: 150px;
+    height: 80px;
+    top: 50px;
+    left: 10%;
+    box-shadow:
+      30px 10px 0 0 #fff,
+      60px 0px 0 0 #fff;
+  }
+  
+  .cloud2 {
+    width: 120px;
+    height: 60px;
+    top: 120px;
+    right: 15%;
+    box-shadow:
+      25px 10px 0 0 #fff,
+      50px 0px 0 0 #fff;
+  }
+  
+  /* Animation */
+  @keyframes fadeScaleIn {
+    to {
+      transform: scale(1);
+      opacity: 1;
+    }
+  }
+  

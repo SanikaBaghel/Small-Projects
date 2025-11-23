@@ -1,0 +1,84 @@
+body {
+    margin: 0;
+    font-family: sans-serif;
+    background: #5f687a;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+  
+  .testimonial-container {
+    position: relative;
+    width: 300px;
+    text-align: center;
+    background: #3b3b3b;
+    padding: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+  }
+  
+  .slide {
+    opacity: 0;
+    visibility: hidden;
+    position: absolute;
+    transition: opacity 0.5s ease;
+    width: 100%;
+  }
+  
+  .slide.active {
+    opacity: 1;
+    visibility: visible;
+    position: relative;
+  }
+  
+  
+  .profile-img {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 10px;
+  }
+  
+  .prev, .next {
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    background-color: rgba(255,255,255,0.3);
+    border: none;
+    font-size: 24px;
+    padding: 5px 10px;
+    border-radius: 50%;
+    color: #fff;
+    transform: translateY(-50%);
+    z-index: 10;
+  }
+  
+  .prev {
+    left: 10px;
+  }
+  
+  .next {
+    right: 10px;
+  }
+  
+  .dots {
+    margin-top: 15px;
+  }
+  
+  .dot {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    margin: 5px;
+    background: #bbb;
+    border-radius: 50%;
+    cursor: pointer;
+  }
+  
+  .dot.active {
+    background: #4caf50;
+  }
+  

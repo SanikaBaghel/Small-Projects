@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rock Paper Scissors Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <section class="rps-game" aria-label="Rock Paper Scissors Game">
+    <h1>Rock Paper Scissors</h1>
+    
+    <div class="choices" role="group" aria-label="Choose your move">
+      <button class="choice" data-choice="rock" aria-label="Rock">✊</button>
+      <button class="choice" data-choice="paper" aria-label="Paper">✋</button>
+      <button class="choice" data-choice="scissors" aria-label="Scissors">✌️</button>
+    </div>
+
+    <div class="result" aria-live="polite" aria-atomic="true">
+      <p class="feedback">Make your move!</p>
+      <div class="scoreboard" aria-label="Scoreboard">
+        <span>Player: <span id="player-score">0</span></span>
+        <span>Computer: <span id="computer-score">0</span></span>
+      </div>
+    </div>
+
+    <button id="reset-btn" aria-label="Reset game">Reset Game</button>
+  </section>
+
+  <!-- Sounds -->
+  <audio id="click-sound" src="https://actions.google.com/sounds/v1/ui/click.ogg"></audio>
+  <audio id="win-sound" src="https://actions.google.com/sounds/v1/cartoon/clang_and_wobble.ogg"></audio>
+  <audio id="lose-sound" src="https://actions.google.com/sounds/v1/cartoon/boing.ogg"></audio>
+  <audio id="draw-sound" src="https://actions.google.com/sounds/v1/cartoon/pop.ogg"></audio>
+  <audio id="reset-sound" src="https://actions.google.com/sounds/v1/alarms/beep_short.ogg"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>

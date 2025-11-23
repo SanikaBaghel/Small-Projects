@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Testimonial Slider - Project 2</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <section class="testimonial-container">
+    
+    <div class="sliderWrapper">
+      <div class="slides">
+        <div class="slide active">
+          <img src="./Alicee.jpeg" alt="User 1" class="profile-img" />
+          <h3 class="user-name">Alice Johnson</h3>
+          <p class="quote">"This product changed my life! Highly recommended."</p>
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+        </div>
+        <div class="slide">
+          <img src="./Mark.jpeg" alt="User 2" class="profile-img" />
+          <h3 class="user-name">Mark Smith</h3>
+          <p class="quote">"Fantastic service and support. Very happy with my purchase."</p>
+          <div class="stars">⭐⭐⭐⭐</div>
+        </div>
+        <div class="slide">
+          <img src="./sofia.jpg" alt="User 3" class="profile-img" />
+          <h3 class="user-name">Chae won</h3>
+          <p class="quote">"A seamless experience from start to finish."</p>
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+        </div>
+      </div>
+    </div>
+
+    <button class="nav prev" aria-label="Previous testimonial">&#10094;</button>
+    <button class="nav next" aria-label="Next testimonial">&#10095;</button>
+
+    <div class="dots">
+      <span class="dot active" data-slide="0"></span>
+      <span class="dot" data-slide="1"></span>
+      <span class="dot" data-slide="2"></span>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
